@@ -1,0 +1,18 @@
+[
+  {
+    "candidate_id": "MathVista_672_F2_pycf1",
+    "sample_id": "MathVista_672",
+    "authority": "user_explicit_approval_20261203",
+    "risk": "生成代码中Crimson仅19点；首点是否被原图遮挡尚未通过源数值核实。",
+    "previous_reject_review_preserved": true,
+    "source_numeric_data_verified": false
+  },
+  {
+    "candidate_id": "MathVista_672_F3_pycf1",
+    "sample_id": "MathVista_672",
+    "authority": "user_explicit_approval_20261203",
+    "risk": "生成代码中Gray末5项为NaN；原图后段点是否被遮挡尚未通过源数值核实。",
+    "previous_reject_review_preserved": true,
+    "source_numeric_data_verified": false
+  }
+]

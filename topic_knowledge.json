@@ -1,0 +1,3533 @@
+{
+  "version": "curriculum_topic_knowledge_20261203_closeout",
+  "date": "2026-12-03",
+  "status": "124项内容不变；19道现有标签建议已落实，1道恢复设问后补标，6道明确为本地源题缺失",
+  "hierarchy": [
+    "topic",
+    "knowledge"
+  ],
+  "provenance": "依据公开转载课标内容作跨学段研究归并，不是教育部发布的两级标签表",
+  "scope": "当前原题及其共用标签的反事实候选；跨学科应用不是纯数学质量认证",
+  "source_directory": "../official_curriculum_documents_20261130",
+  "source_manifest_sha256": "7a41f4dbf521d46f4860746da232f1345b096b1dfcc4c9948725895c85e3c5db",
+  "topics": [
+    {
+      "topic_id": "NA",
+      "topic": "数与代数",
+      "definition": "数、式、关系、方程、函数及其代数和微积分方法；含高中集合与逻辑语言。本研究另纳入基础算法与程序框图。本轮另纳入已列明的研究扩展条目，相关内容深度不等于课标已全部规定。为保持四个一级主题，本研究将离散图结构、组合配置、网络优化及群的条目组织于本主题；这是研究扩展，不表示这些数学分支等同于代数或课标原领域。",
+      "name_status": "沿用义务教育课标领域名称，在本研究作为topic使用",
+      "knowledge": [
+        {
+          "knowledge_id": "NA001",
+          "knowledge": "整数与数位",
+          "definition": "整数的意义、计数、数位和位值、读写及大小比较。",
+          "boundary": "分数小数用相应标签；图形数量比较只有实质考查数概念时选本项。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第一学段（1～2年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                18,
+                20
+              ],
+              "locator_entry": 1
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                21,
+                23
+              ],
+              "locator_entry": 2
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA002",
+          "knowledge": "分数",
+          "definition": "分数的意义、等值、大小、数形表示及四则运算。",
+          "boundary": "百分数优先标百分数；求图形面积不是因为图被分块就标分数。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                21,
+                23
+              ],
+              "locator_entry": 2
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                23,
+                26
+              ],
+              "locator_entry": 3
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA003",
+          "knowledge": "小数",
+          "definition": "小数意义、数位、比较、与分数转换及运算。",
+          "boundary": "单纯数据写成小数不必标本项。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                21,
+                23
+              ],
+              "locator_entry": 2
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                23,
+                26
+              ],
+              "locator_entry": 3
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA004",
+          "knowledge": "百分数",
+          "definition": "百分数意义及部分与整体、百分率、增减率的计算。",
+          "boundary": "一般比与比例另标；统计图只要求读百分比时可辅助使用。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                23,
+                26
+              ],
+              "locator_entry": 3
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                39,
+                41
+              ],
+              "locator_entry": 11
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA005",
+          "knowledge": "因数与倍数",
+          "definition": "因数、倍数、公因数、公倍数、质数、合数及整除关系。",
+          "boundary": "规律图中数个物体不必涉及因数倍数。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                23,
+                26
+              ],
+              "locator_entry": 3
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA006",
+          "knowledge": "有理数与实数",
+          "definition": "正负数、有理数、无理数、实数及绝对值、相反数、数的比较和运算。",
+          "boundary": "数轴表示单独标数轴；复数另标。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                54,
+                61
+              ],
+              "locator_entry": 4
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "综合与实践",
+              "printed_pages": [
+                49,
+                52
+              ],
+              "locator_entry": 15
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA007",
+          "knowledge": "数轴",
+          "definition": "在数轴上表示、比较数，求对应数、距离或区间。",
+          "boundary": "二维位置定位用平面直角坐标系；二元不等式区域另标。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                54,
+                61
+              ],
+              "locator_entry": 4
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA008",
+          "knowledge": "四则运算与运算律",
+          "definition": "四则运算关系、混合运算、运算顺序及运算律。",
+          "boundary": "只作为复杂题的机械计算通常不辅助标注；分数小数专门运算优先相应标签。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第一学段（1～2年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                18,
+                20
+              ],
+              "locator_entry": 1
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                21,
+                23
+              ],
+              "locator_entry": 2
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                23,
+                26
+              ],
+              "locator_entry": 3
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA009",
+          "knowledge": "近似数与估算",
+          "definition": "近似值、精确度、四舍五入、估算及科学记数法。",
+          "boundary": "不是所有近似画出的图形都涉及估算。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                21,
+                23
+              ],
+              "locator_entry": 2
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                23,
+                26
+              ],
+              "locator_entry": 3
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                54,
+                61
+              ],
+              "locator_entry": 4
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA010",
+          "knowledge": "数量关系",
+          "definition": "加减乘除模型及总量、单价、数量、路程、速度、时间等关系。",
+          "boundary": "列方程或函数为核心时优先对应标签；生活背景本身不构成综合实践。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第一学段（1～2年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                18,
+                20
+              ],
+              "locator_entry": 1
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                21,
+                23
+              ],
+              "locator_entry": 2
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                23,
+                26
+              ],
+              "locator_entry": 3
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                54,
+                61
+              ],
+              "locator_entry": 4
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA011",
+          "knowledge": "比与比例",
+          "definition": "比、比值、比例、比例分配及正反比例关系。",
+          "boundary": "明确求反比例函数性质时用该函数标签；相似图形证明优先几何标签。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                23,
+                26
+              ],
+              "locator_entry": 3
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                54,
+                61
+              ],
+              "locator_entry": 4
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA012",
+          "knowledge": "代数式与整式",
+          "definition": "用字母表示数、代数式求值、整式运算、乘法公式和因式分解。",
+          "boundary": "方程求解与分式根式分别标注。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                23,
+                26
+              ],
+              "locator_entry": 3
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                54,
+                61
+              ],
+              "locator_entry": 4
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA013",
+          "knowledge": "分式",
+          "definition": "分式意义、约分通分、运算及取值限制。",
+          "boundary": "分式方程以方程为主，本项仅在分式性质实质参与时辅助。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                54,
+                61
+              ],
+              "locator_entry": 4
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA014",
+          "knowledge": "二次根式",
+          "definition": "二次根式性质、化简及运算。",
+          "boundary": "一般实数分类不是根式运算；幂函数图象另标。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                54,
+                61
+              ],
+              "locator_entry": 4
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA015",
+          "knowledge": "方程与方程组",
+          "definition": "一元一次、二元一次方程组、分式方程的建立、解与应用。",
+          "boundary": "一元二次方程单列；一般矩阵求解另标线性方程组。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                54,
+                61
+              ],
+              "locator_entry": 4
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA016",
+          "knowledge": "一元二次方程",
+          "definition": "一元二次方程的解法、根与系数关系及实际应用。",
+          "boundary": "二次函数图象和一元二次不等式分别标注。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                54,
+                61
+              ],
+              "locator_entry": 4
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "预备知识",
+              "printed_pages": [
+                14,
+                17
+              ],
+              "locator_entry": 17
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA017",
+          "knowledge": "不等式与不等式组",
+          "definition": "不等式性质、一元一次或一元二次不等式及解集。",
+          "boundary": "基本不等式与二元线性约束另列。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                54,
+                61
+              ],
+              "locator_entry": 4
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "预备知识",
+              "printed_pages": [
+                14,
+                17
+              ],
+              "locator_entry": 17
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA018",
+          "knowledge": "基本不等式",
+          "definition": "利用基本不等式及等号条件比较、证明或求最值。",
+          "boundary": "不能将所有大小比较都归入本项。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "预备知识",
+              "printed_pages": [
+                14,
+                17
+              ],
+              "locator_entry": 17
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA019",
+          "knowledge": "集合",
+          "definition": "集合表示、元素关系、集合间关系及交并补运算。",
+          "boundary": "韦恩图是载体；若实质是事件概率则概率为主。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "预备知识",
+              "printed_pages": [
+                14,
+                17
+              ],
+              "locator_entry": 17
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA020",
+          "knowledge": "常用逻辑用语",
+          "definition": "命题、充分必要条件、全称量词和存在量词及其否定。",
+          "boundary": "普通阅读推理或所有数学证明不自动标本项。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "预备知识",
+              "printed_pages": [
+                14,
+                17
+              ],
+              "locator_entry": 17
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/C类",
+              "heading": "逻辑推理初步",
+              "printed_pages": [
+                62,
+                63
+              ],
+              "locator_entry": 33
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA021",
+          "knowledge": "函数概念与表示",
+          "definition": "变量对应、定义域值域、反函数关系及图象、表格、解析式间的函数表示。",
+          "boundary": "反函数限对应关系及图象理解；具体函数类型或性质是核心时优先更具体标签。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                54,
+                61
+              ],
+              "locator_entry": 4
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "函数",
+              "printed_pages": [
+                18,
+                24
+              ],
+              "locator_entry": 18
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA022",
+          "knowledge": "函数性质",
+          "definition": "单调性、奇偶性、周期性、对称性、最值及图象性质。",
+          "boundary": "只读出一个函数值优先函数概念与表示；导数法求性质另加导数。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "函数",
+              "printed_pages": [
+                18,
+                24
+              ],
+              "locator_entry": 18
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "函数",
+              "printed_pages": [
+                36,
+                40
+              ],
+              "locator_entry": 22
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA023",
+          "knowledge": "一次函数",
+          "definition": "一次函数、正比例函数的图象、斜率、截距、关系与应用。",
+          "boundary": "把直线当几何对象研究方程和位置关系时用直线与方程。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                54,
+                61
+              ],
+              "locator_entry": 4
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "函数",
+              "printed_pages": [
+                18,
+                24
+              ],
+              "locator_entry": 18
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA024",
+          "knowledge": "反比例函数",
+          "definition": "反比例函数的图象、性质及应用。",
+          "boundary": "仅作比例分配不标本项。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                54,
+                61
+              ],
+              "locator_entry": 4
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA025",
+          "knowledge": "二次函数",
+          "definition": "抛物线函数的图象、顶点、对称轴、参数及最值应用。",
+          "boundary": "圆锥曲线定义、焦点准线问题用抛物线标签。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "数与代数",
+              "printed_pages": [
+                54,
+                61
+              ],
+              "locator_entry": 4
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "预备知识",
+              "printed_pages": [
+                14,
+                17
+              ],
+              "locator_entry": 17
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "函数",
+              "printed_pages": [
+                18,
+                24
+              ],
+              "locator_entry": 18
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA026",
+          "knowledge": "幂函数",
+          "definition": "幂函数的形式、图象与性质。",
+          "boundary": "指数在自变量位置时为指数函数；单纯数的乘方不标本项。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "函数",
+              "printed_pages": [
+                18,
+                24
+              ],
+              "locator_entry": 18
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA027",
+          "knowledge": "指数与指数函数",
+          "definition": "指数运算及指数函数图象、性质和增长模型。",
+          "boundary": "普通整式乘方优先代数式与整式；幂函数区别自变量位置。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "函数",
+              "printed_pages": [
+                18,
+                24
+              ],
+              "locator_entry": 18
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/B类",
+              "heading": "模型",
+              "printed_pages": [
+                61,
+                62
+              ],
+              "locator_entry": 32
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA028",
+          "knowledge": "对数与对数函数",
+          "definition": "对数概念、运算及对数函数的图象与性质。",
+          "boundary": "题面含对数刻度但无需理解对数关系时不自动标本项。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "函数",
+              "printed_pages": [
+                18,
+                24
+              ],
+              "locator_entry": 18
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA029",
+          "knowledge": "三角函数",
+          "definition": "任意角、弧度、单位圆及正弦余弦正切函数的图象、恒等关系和周期变换。",
+          "boundary": "直角三角形边角求解用锐角三角函数；正余弦定理另列。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "函数",
+              "printed_pages": [
+                18,
+                24
+              ],
+              "locator_entry": 18
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA030",
+          "knowledge": "函数应用",
+          "definition": "用函数模型、零点或二分法研究实际问题与方程近似解。",
+          "boundary": "若仅识别某类函数可用具体函数标签，不作为所有函数题的兜底。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "函数",
+              "printed_pages": [
+                18,
+                24
+              ],
+              "locator_entry": 18
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/B类",
+              "heading": "模型",
+              "printed_pages": [
+                61,
+                62
+              ],
+              "locator_entry": 32
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA031",
+          "knowledge": "等差数列",
+          "definition": "等差数列的通项、递推、前n项和及性质。",
+          "boundary": "需先确认等差关系；一般图形规律不默认是等差。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "函数",
+              "printed_pages": [
+                36,
+                40
+              ],
+              "locator_entry": 22
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA032",
+          "knowledge": "等比数列",
+          "definition": "等比数列的通项、递推、前n项和及性质。",
+          "boundary": "一次百分率计算不必标等比数列。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "函数",
+              "printed_pages": [
+                36,
+                40
+              ],
+              "locator_entry": 22
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA033",
+          "knowledge": "数列",
+          "definition": "一般数列的表示、递推、求和及规律。",
+          "boundary": "可明确归入等差或等比时优先具体标签。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "函数",
+              "printed_pages": [
+                36,
+                40
+              ],
+              "locator_entry": 22
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA034",
+          "knowledge": "导数及其应用",
+          "definition": "导数的变化率和切线意义、运算以及单调性、极值最值应用。",
+          "boundary": "积分、微分和极限为独立知识；仅图象斜率不必是导数。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "函数",
+              "printed_pages": [
+                36,
+                40
+              ],
+              "locator_entry": 22
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/A类",
+              "heading": "微积分",
+              "printed_pages": [
+                50,
+                52
+              ],
+              "locator_entry": 26
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/B类",
+              "heading": "微积分",
+              "printed_pages": [
+                56,
+                58
+              ],
+              "locator_entry": 29
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA035",
+          "knowledge": "极限与连续",
+          "definition": "数列或函数极限、连续性的基本概念和计算。",
+          "boundary": "图象看起来连着不等于实质考查连续性；不推广到完整大学分析课程。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/A类",
+              "heading": "微积分",
+              "printed_pages": [
+                50,
+                52
+              ],
+              "locator_entry": 26
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/B类",
+              "heading": "微积分",
+              "printed_pages": [
+                56,
+                58
+              ],
+              "locator_entry": 29
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA036",
+          "knowledge": "微分",
+          "definition": "微分的概念、运算与近似应用。",
+          "boundary": "导数运算不必同时标微分。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/A类",
+              "heading": "微积分",
+              "printed_pages": [
+                50,
+                52
+              ],
+              "locator_entry": 26
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/B类",
+              "heading": "微积分",
+              "printed_pages": [
+                56,
+                58
+              ],
+              "locator_entry": 29
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA037",
+          "knowledge": "定积分及其应用",
+          "definition": "定积分、微积分基本定理及面积等应用。",
+          "boundary": "常规几何面积不用本项；不将泛函等内容归入。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/A类",
+              "heading": "微积分",
+              "printed_pages": [
+                50,
+                52
+              ],
+              "locator_entry": 26
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/B类",
+              "heading": "微积分",
+              "printed_pages": [
+                56,
+                58
+              ],
+              "locator_entry": 29
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA038",
+          "knowledge": "二元函数与偏导数",
+          "definition": "二元函数、偏导数及简单最值问题。",
+          "boundary": "坐标系中的二元方程不等于二元函数微积分；依据限高中选修范围。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/B类",
+              "heading": "微积分",
+              "printed_pages": [
+                56,
+                58
+              ],
+              "locator_entry": 29
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA039",
+          "knowledge": "复数",
+          "definition": "复数概念、运算、共轭、复平面及几何意义。",
+          "boundary": "平面向量与复数表达可相关但不是同义标签。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "几何与代数",
+              "printed_pages": [
+                24,
+                29
+              ],
+              "locator_entry": 19
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA040",
+          "knowledge": "矩阵与行列式",
+          "definition": "课标选修范围内矩阵运算、行列式及其应用。",
+          "boundary": "普通数据表不是矩阵知识；不泛化为完整线性代数课程。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/A类",
+              "heading": "空间向量与代数",
+              "printed_pages": [
+                52,
+                54
+              ],
+              "locator_entry": 27
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/B类",
+              "heading": "空间向量与代数",
+              "printed_pages": [
+                58,
+                59
+              ],
+              "locator_entry": 30
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA041",
+          "knowledge": "线性方程组",
+          "definition": "用向量、矩阵或行列式处理线性方程组及解的结构。",
+          "boundary": "初中二元一次方程组常规代入消元归方程与方程组。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/A类",
+              "heading": "空间向量与代数",
+              "printed_pages": [
+                52,
+                54
+              ],
+              "locator_entry": 27
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/B类",
+              "heading": "空间向量与代数",
+              "printed_pages": [
+                58,
+                59
+              ],
+              "locator_entry": 30
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA042",
+          "knowledge": "二元一次不等式与线性约束",
+          "definition": "在坐标平面表示二元一次不等式约束，研究简单线性可行域。",
+          "boundary": "由高中线性模型相关内容作研究细化；运筹优化超出相应范围时不可强行覆盖。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "dataset_extension_not_explicit_curriculum_item",
+          "evidence_note": "为当前数据集中平面不等式区域题设置的研究补充；未在本轮课标正文检索到该明确条目。线性模型章节仅为相关背景，不能作为直接规定的证据。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/B类",
+              "heading": "模型",
+              "printed_pages": [
+                61,
+                62
+              ],
+              "locator_entry": 32
+            }
+          ]
+        },
+        {
+          "knowledge_id": "NA043",
+          "knowledge": "基础算法与程序",
+          "definition": "识别顺序、条件和循环结构，按赋值先后更新变量，判断终止条件、迭代次数及程序输出；含基础伪代码和程序框图。",
+          "boundary": "流程图外观不等于算法知识。纯工艺文字匹配归跨学科应用；Dijkstra、Prim等专门图算法不因含算法二字就视为已覆盖。",
+          "source_refs": [],
+          "name_status": "用户确认的研究命名，不是课标逐字标题",
+          "evidence_status": "research_extension_user_approved",
+          "evidence_note": "用户确认的研究补充；未将其冒称为本轮2025课标中已核实的独立条目。归数与代数为研究组织约定。",
+          "aliases": [
+            "算法与程序框图"
+          ]
+        },
+        {
+          "knowledge_id": "NA044",
+          "knowledge": "常微分方程与斜率场",
+          "definition": "常微分方程的导数关系、斜率场及解曲线的局部方向，依据点处斜率匹配方程。",
+          "boundary": "区别对已知函数求导；本条不自动覆盖偏微分方程或全部微分方程理论。",
+          "source_refs": [],
+          "name_status": "本研究命名，非课标逐字标题",
+          "evidence_status": "research_extension_topic_assignment_user_approved",
+          "evidence_note": "用户同意由现有主题承载；依据直接看图审核补充二级内容，未声称该技术深度在本轮课标中逐项列明。"
+        },
+        {
+          "knowledge_id": "NA045",
+          "knowledge": "高次多项式与零点关系",
+          "definition": "高次多项式的实零点、非实根、系数与根之间的关系及图象信息的联合使用。",
+          "boundary": "一元二次方程优先原有专门标签；不泛化为抽象域论或全部多项式代数。",
+          "source_refs": [],
+          "name_status": "本研究命名，非课标逐字标题",
+          "evidence_status": "research_extension_topic_assignment_user_approved",
+          "evidence_note": "用户同意由现有主题承载；依据直接看图审核补充二级内容，未声称该技术深度在本轮课标中逐项列明。"
+        },
+        {
+          "knowledge_id": "NA046",
+          "knowledge": "函数凸性",
+          "definition": "一元或多元函数凸性及其图象、线段或定义层面的判别。",
+          "boundary": "不把最值、单调性直接等同凸性；重点为一元二阶导数符号时优先二阶导数与凹凸性。",
+          "source_refs": [],
+          "name_status": "本研究命名，非课标逐字标题",
+          "evidence_status": "research_extension_topic_assignment_user_approved",
+          "evidence_note": "用户同意由现有主题承载；依据直接看图审核补充二级内容，未声称该技术深度在本轮课标中逐项列明。"
+        },
+        {
+          "knowledge_id": "NA047",
+          "knowledge": "二阶导数与凹凸性",
+          "definition": "一元函数二阶导数符号、凹凸区间、拐点及函数与导函数图象的相关解释。",
+          "boundary": "只研究一阶导数与单调极值时用原有导数标签；多元凸性并非由单个二阶导数决定。",
+          "source_refs": [],
+          "name_status": "本研究命名，非课标逐字标题",
+          "evidence_status": "research_extension_topic_assignment_user_approved",
+          "evidence_note": "用户同意由现有主题承载；依据直接看图审核补充二级内容，未声称该技术深度在本轮课标中逐项列明。"
+        },
+        {
+          "knowledge_id": "NA048",
+          "knowledge": "周期位置与模运算",
+          "definition": "利用整数余数、同余和周期性研究重复位置更新、环形步进及位置重合。",
+          "boundary": "仅识别几何旋转角时用旋转标签；不将所有周期函数归于本项，不覆盖完整代数数论。",
+          "source_refs": [],
+          "name_status": "本研究命名，非课标逐字标题",
+          "evidence_status": "research_extension_topic_assignment_user_approved",
+          "evidence_note": "用户同意由现有主题承载；依据直接看图审核补充二级内容，未声称该技术深度在本轮课标中逐项列明。"
+        },
+        {
+          "knowledge_id": "NA049",
+          "knowledge": "图的结构与遍历",
+          "definition": "研究离散图的顶点、边、度、连通关系、桥、二分性、子图，以及在边或顶点访问约束下的遍历、路径可行性和步数奇偶关系。",
+          "boundary": "明确区分顶点与边、每边最多一次与每顶点恰一次；加权代价优化用图与网络优化，着色用图着色与邻接约束。",
+          "source_refs": [],
+          "name_status": "研究命名，非课标逐字标题",
+          "evidence_status": "research_extension_with_user_approved_four_topic_organization",
+          "evidence_note": "基于既有直接看图审核及用户要求只扩充二级知识点；未核实为所据课标中的明确独立条目，不宣称其全部技术深度由课标规定。本轮按用户同意合并二级标签，未增加官方来源声称。",
+          "aliases": [
+            "图的基本结构与连通性",
+            "图的遍历与路径奇偶性"
+          ],
+          "merged_from_ids": [
+            "NA049",
+            "NA052"
+          ],
+          "merge_note": "用户同意按共同数学对象与任务合并；历史细分名称保留为来源，不增设第三级。"
+        },
+        {
+          "knowledge_id": "NA050",
+          "knowledge": "图与网络优化",
+          "definition": "在带权路径、连接、容量、供需或工序依赖约束下研究最短路径、最小生成树、最大流、网络调配与最早完工时间；包含相关基础算法的执行。",
+          "boundary": "保留各题具体目标和条件：最短路径、生成树、最大流及并行工期不能互相替代；并非所有图算法都归此项，普通程序控制仍用基础算法与程序。",
+          "source_refs": [],
+          "name_status": "研究命名，非课标逐字标题",
+          "evidence_status": "research_extension_with_user_approved_four_topic_organization",
+          "evidence_note": "基于既有直接看图审核及用户要求只扩充二级知识点；未核实为所据课标中的明确独立条目，不宣称其全部技术深度由课标规定。本轮按用户同意合并二级标签，未增加官方来源声称。",
+          "aliases": [
+            "最短路径与最短路算法",
+            "最小生成树",
+            "网络流",
+            "网络调配与工序优化"
+          ],
+          "merged_from_ids": [
+            "NA050",
+            "NA051",
+            "NA054",
+            "NA055"
+          ],
+          "merge_note": "用户同意按共同数学对象与任务合并；历史细分名称保留为来源，不增设第三级。"
+        },
+        {
+          "knowledge_id": "NA053",
+          "knowledge": "图着色与邻接约束",
+          "definition": "图的顶点或区域着色，在给定邻接规则和颜色数下推断可行颜色及必同色、必异色关系。",
+          "boundary": "不是简单颜色识别；区域共享边与共享顶点是不同规则，须以题干为准。",
+          "source_refs": [],
+          "name_status": "研究命名，非课标逐字标题",
+          "evidence_status": "research_extension_with_user_approved_four_topic_organization",
+          "evidence_note": "基于既有直接看图审核及用户要求只扩充二级知识点；未核实为所据课标中的明确独立条目，不宣称其全部技术深度由课标规定。"
+        },
+        {
+          "knowledge_id": "NA056",
+          "knowledge": "组合配置与匹配约束",
+          "definition": "有限对象的配对、重排与配置，在给定对应或边缘匹配条件下判断可行方案。",
+          "boundary": "不是英语组词或一般无对象的逻辑能力；纯排列组合计数优先原有计数原理条目。",
+          "source_refs": [],
+          "name_status": "研究命名，非课标逐字标题",
+          "evidence_status": "research_extension_with_user_approved_four_topic_organization",
+          "evidence_note": "基于既有直接看图审核及用户要求只扩充二级知识点；未核实为所据课标中的明确独立条目，不宣称其全部技术深度由课标规定。"
+        },
+        {
+          "knowledge_id": "NA057",
+          "knowledge": "群与凯莱图",
+          "definition": "群运算及生成元关系在凯莱图中的表示，依据带标记边和作用规则研究群结构图。",
+          "boundary": "不是任意有向图都为凯莱图；不将图形旋转题自动归群论，也不声称覆盖全部抽象代数。",
+          "source_refs": [],
+          "name_status": "研究命名，非课标逐字标题",
+          "evidence_status": "research_extension_with_user_approved_four_topic_organization",
+          "evidence_note": "基于既有直接看图审核及用户要求只扩充二级知识点；未核实为所据课标中的明确独立条目，不宣称其全部技术深度由课标规定。"
+        }
+      ],
+      "previous_topic_definition": "数、式、关系、方程、函数及其代数和微积分方法；含高中集合与逻辑语言。",
+      "scope_extension_status": "user_approved_research_extension_not_official_domain_definition"
+    },
+    {
+      "topic_id": "GG",
+      "topic": "图形与几何",
+      "definition": "平面与空间图形、度量、位置、变换，以及坐标和向量方法。本轮另纳入已列明的研究扩展条目，相关内容深度不等于课标已全部规定。另列曲线连通与纽结链环作为拓扑研究扩展，不按图像外观归类。",
+      "name_status": "沿用义务教育课标领域名称，在本研究作为topic使用",
+      "knowledge": [
+        {
+          "knowledge_id": "GG001",
+          "knowledge": "平面图形的认识",
+          "definition": "辨认及分类基本平面图形、边角和简单组合结构。",
+          "boundary": "证明性质或定理优先对应具体几何知识，不能仅因有三角形就主标本项。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第一学段（1～2年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                28,
+                29
+              ],
+              "locator_entry": 5
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                29,
+                31
+              ],
+              "locator_entry": 6
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                32,
+                35
+              ],
+              "locator_entry": 7
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG002",
+          "knowledge": "立体图形的认识",
+          "definition": "辨认及分类柱锥球等立体图形及面棱顶点。",
+          "boundary": "空间位置关系或体积问题优先相应标签。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第一学段（1～2年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                28,
+                29
+              ],
+              "locator_entry": 5
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                32,
+                35
+              ],
+              "locator_entry": 7
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "几何与代数",
+              "printed_pages": [
+                24,
+                29
+              ],
+              "locator_entry": 19
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG003",
+          "knowledge": "长度与单位",
+          "definition": "长度单位、单位换算、线段长度测量与比较。",
+          "boundary": "用定理求边长优先定理；一般质量时间换算不归此项。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第一学段（1～2年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                28,
+                29
+              ],
+              "locator_entry": 5
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                29,
+                31
+              ],
+              "locator_entry": 6
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                32,
+                35
+              ],
+              "locator_entry": 7
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG004",
+          "knowledge": "角",
+          "definition": "角的概念、分类、度量、余角补角及角平分线。",
+          "boundary": "三角形内角关系等专门性质优先相应标签。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                29,
+                31
+              ],
+              "locator_entry": 6
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                62,
+                72
+              ],
+              "locator_entry": 8
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG005",
+          "knowledge": "相交线与平行线",
+          "definition": "垂直、平行、相交线角关系及其性质判定。",
+          "boundary": "空间直线平面关系用空间位置关系。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                62,
+                72
+              ],
+              "locator_entry": 8
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG006",
+          "knowledge": "三角形",
+          "definition": "三角形分类、边角关系、重要线段及基础性质。",
+          "boundary": "全等相似、勾股、正余弦定理单列。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                29,
+                31
+              ],
+              "locator_entry": 6
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                32,
+                35
+              ],
+              "locator_entry": 7
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                62,
+                72
+              ],
+              "locator_entry": 8
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG007",
+          "knowledge": "全等三角形",
+          "definition": "三角形全等性质、判定及应用。",
+          "boundary": "相似而大小不同不能标全等。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                62,
+                72
+              ],
+              "locator_entry": 8
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG008",
+          "knowledge": "相似图形",
+          "definition": "图形相似、三角形相似性质判定及相似比应用。",
+          "boundary": "仅按比例读地图不一定涉及相似证明；简单放缩可标位似与图形放缩。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                62,
+                72
+              ],
+              "locator_entry": 8
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG009",
+          "knowledge": "勾股定理",
+          "definition": "勾股定理、逆定理及直角三角形长度关系。",
+          "boundary": "正余弦定义不作为其同义项。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                62,
+                72
+              ],
+              "locator_entry": 8
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG010",
+          "knowledge": "四边形",
+          "definition": "四边形、多边形内外角及一般性质。",
+          "boundary": "平行四边形与特殊平行四边形优先专门标签。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                29,
+                31
+              ],
+              "locator_entry": 6
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                62,
+                72
+              ],
+              "locator_entry": 8
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG011",
+          "knowledge": "平行四边形",
+          "definition": "平行四边形性质、判定及应用。",
+          "boundary": "矩形菱形正方形的专属性质优先特殊平行四边形。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                62,
+                72
+              ],
+              "locator_entry": 8
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG012",
+          "knowledge": "特殊平行四边形",
+          "definition": "矩形、菱形、正方形的性质、判定与联系。",
+          "boundary": "仅辨认方形可标平面图形的认识；不另造按题型命名的标签。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                62,
+                72
+              ],
+              "locator_entry": 8
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG013",
+          "knowledge": "圆",
+          "definition": "圆的基本元素、弦弧、圆心角圆周角、切线及与直线或圆的位置关系。",
+          "boundary": "圆的周长面积、圆方程分别单列。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                32,
+                35
+              ],
+              "locator_entry": 7
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                62,
+                72
+              ],
+              "locator_entry": 8
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG014",
+          "knowledge": "周长",
+          "definition": "平面图形边界长度、圆周长及组合图形周长。",
+          "boundary": "面积不是周长；依赖圆性质时可加圆。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                29,
+                31
+              ],
+              "locator_entry": 6
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                32,
+                35
+              ],
+              "locator_entry": 7
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG015",
+          "knowledge": "面积",
+          "definition": "基本与组合平面图形、圆和扇形面积及面积单位。",
+          "boundary": "用定积分计算为积分主标；表面积单列。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                29,
+                31
+              ],
+              "locator_entry": 6
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                32,
+                35
+              ],
+              "locator_entry": 7
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                62,
+                72
+              ],
+              "locator_entry": 8
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG016",
+          "knowledge": "表面积",
+          "definition": "常见几何体与组合体表面积。",
+          "boundary": "立体体积单列；展开图为关键时可辅助标观察与投影。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                32,
+                35
+              ],
+              "locator_entry": 7
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "几何与代数",
+              "printed_pages": [
+                24,
+                29
+              ],
+              "locator_entry": 19
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG017",
+          "knowledge": "体积与容积",
+          "definition": "几何体与组合体体积、容积及单位换算。",
+          "boundary": "质量不是体积；仅辨认立体图形用立体图形的认识。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                32,
+                35
+              ],
+              "locator_entry": 7
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "几何与代数",
+              "printed_pages": [
+                24,
+                29
+              ],
+              "locator_entry": 19
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG018",
+          "knowledge": "方向与位置",
+          "definition": "前后左右、方向距离以及方格或数对定位。",
+          "boundary": "涉及坐标运算和方程时用平面直角坐标系。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                32,
+                35
+              ],
+              "locator_entry": 7
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第一学段（1～2年级）",
+              "heading": "综合与实践",
+              "printed_pages": [
+                42,
+                45
+              ],
+              "locator_entry": 13
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "综合与实践",
+              "printed_pages": [
+                46,
+                49
+              ],
+              "locator_entry": 14
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG019",
+          "knowledge": "平面直角坐标系",
+          "definition": "点的坐标、距离及图形的坐标表达。",
+          "boundary": "研究函数图象优先函数知识；直线圆方程用专门标签。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                62,
+                72
+              ],
+              "locator_entry": 8
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "几何与代数",
+              "printed_pages": [
+                40,
+                45
+              ],
+              "locator_entry": 23
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG020",
+          "knowledge": "平移",
+          "definition": "平移的识别、作图、对应点关系及性质。",
+          "boundary": "代数函数参数平移以函数为主；旋转反射分别标注。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                29,
+                31
+              ],
+              "locator_entry": 6
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                32,
+                35
+              ],
+              "locator_entry": 7
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                62,
+                72
+              ],
+              "locator_entry": 8
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG021",
+          "knowledge": "轴对称",
+          "definition": "轴对称、对称轴、对应关系及性质。",
+          "boundary": "中心对称不是轴对称；函数奇偶性以函数性质为主。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                29,
+                31
+              ],
+              "locator_entry": 6
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                32,
+                35
+              ],
+              "locator_entry": 7
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                62,
+                72
+              ],
+              "locator_entry": 8
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG022",
+          "knowledge": "旋转与中心对称",
+          "definition": "旋转要素、旋转对称、中心对称及对应点关系。",
+          "boundary": "图中有角度不代表考查旋转；轴对称单列。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                29,
+                31
+              ],
+              "locator_entry": 6
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                32,
+                35
+              ],
+              "locator_entry": 7
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                62,
+                72
+              ],
+              "locator_entry": 8
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG023",
+          "knowledge": "位似与图形放缩",
+          "definition": "按比例放大缩小及位似中心、位似比。",
+          "boundary": "相似判定证明优先相似图形。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                32,
+                35
+              ],
+              "locator_entry": 7
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                62,
+                72
+              ],
+              "locator_entry": 8
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG024",
+          "knowledge": "观察与投影",
+          "definition": "从不同方向观察、视图、展开图及投影表示。",
+          "boundary": "纯图片识别不自动标注；空间度量可辅助具体立体标签。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                29,
+                31
+              ],
+              "locator_entry": 6
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                32,
+                35
+              ],
+              "locator_entry": 7
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                62,
+                72
+              ],
+              "locator_entry": 8
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "几何与代数",
+              "printed_pages": [
+                24,
+                29
+              ],
+              "locator_entry": 19
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG025",
+          "knowledge": "锐角三角函数",
+          "definition": "直角三角形中正弦余弦正切定义及解直角三角形。",
+          "boundary": "任意角与周期图象用三角函数。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "图形与几何",
+              "printed_pages": [
+                62,
+                72
+              ],
+              "locator_entry": 8
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG026",
+          "knowledge": "正弦定理与余弦定理",
+          "definition": "用正弦、余弦定理求三角形边角及解三角形。",
+          "boundary": "在高中平面向量应用语境下定位；不能由图上含正弦符号直接选取。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "几何与代数",
+              "printed_pages": [
+                24,
+                29
+              ],
+              "locator_entry": 19
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG027",
+          "knowledge": "平面向量",
+          "definition": "平面向量概念、运算、数量积、坐标表示及应用。",
+          "boundary": "三角函数或复数解法不是必然需要向量。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "几何与代数",
+              "printed_pages": [
+                24,
+                29
+              ],
+              "locator_entry": 19
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG028",
+          "knowledge": "空间位置关系",
+          "definition": "空间点线面关系、平行垂直及其性质判定。",
+          "boundary": "用空间向量作为核心方法时可辅标空间向量。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "几何与代数",
+              "printed_pages": [
+                24,
+                29
+              ],
+              "locator_entry": 19
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "几何与代数",
+              "printed_pages": [
+                40,
+                45
+              ],
+              "locator_entry": 23
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG029",
+          "knowledge": "空间角与距离",
+          "definition": "空间线面角、二面角和点线面距离。",
+          "boundary": "体积表面积按相应量标注；需向量法可增加辅助知识。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "几何与代数",
+              "printed_pages": [
+                24,
+                29
+              ],
+              "locator_entry": 19
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "几何与代数",
+              "printed_pages": [
+                40,
+                45
+              ],
+              "locator_entry": 23
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG030",
+          "knowledge": "空间向量",
+          "definition": "空间向量运算、坐标、数量积及空间关系和度量应用。",
+          "boundary": "平面向量单列；矩阵方法单列。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "几何与代数",
+              "printed_pages": [
+                40,
+                45
+              ],
+              "locator_entry": 23
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/A类",
+              "heading": "空间向量与代数",
+              "printed_pages": [
+                52,
+                54
+              ],
+              "locator_entry": 27
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/B类",
+              "heading": "空间向量与代数",
+              "printed_pages": [
+                58,
+                59
+              ],
+              "locator_entry": 30
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG031",
+          "knowledge": "直线与方程",
+          "definition": "直线方程、斜率、交点、平行垂直和点到直线距离。",
+          "boundary": "把直线当输入输出函数研究时标一次函数。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "几何与代数",
+              "printed_pages": [
+                40,
+                45
+              ],
+              "locator_entry": 23
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG032",
+          "knowledge": "圆与方程",
+          "definition": "圆的标准或一般方程及直线圆的位置关系。",
+          "boundary": "不使用坐标方程的圆性质用圆。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "几何与代数",
+              "printed_pages": [
+                40,
+                45
+              ],
+              "locator_entry": 23
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG033",
+          "knowledge": "椭圆",
+          "definition": "椭圆定义、标准方程、几何性质及相关位置问题。",
+          "boundary": "一般椭圆形物体识别不涉及解析几何时不选取。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "几何与代数",
+              "printed_pages": [
+                40,
+                45
+              ],
+              "locator_entry": 23
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG034",
+          "knowledge": "双曲线",
+          "definition": "双曲线定义、标准方程、渐近线及几何性质。",
+          "boundary": "反比例函数初中题优先反比例函数。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "几何与代数",
+              "printed_pages": [
+                40,
+                45
+              ],
+              "locator_entry": 23
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG035",
+          "knowledge": "抛物线",
+          "definition": "抛物线焦点准线定义、标准方程和几何性质。",
+          "boundary": "函数顶点、开口、截距问题优先二次函数。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "几何与代数",
+              "printed_pages": [
+                40,
+                45
+              ],
+              "locator_entry": 23
+            }
+          ]
+        },
+        {
+          "knowledge_id": "GG036",
+          "knowledge": "全等图形",
+          "definition": "一般平面图形在形状与大小上的全等关系，利用对应边角或刚性运动比较图形。",
+          "boundary": "全等三角形的专门判定仍用GG007；大小不同的相似图形不是全等，不据不精确示意图猜测严格条件。",
+          "source_refs": [],
+          "name_status": "本研究命名，非课标逐字标题",
+          "evidence_status": "research_extension_topic_assignment_user_approved",
+          "evidence_note": "用户同意由现有主题承载；依据直接看图审核补充二级内容，未声称该技术深度在本轮课标中逐项列明。"
+        },
+        {
+          "knowledge_id": "GG037",
+          "knowledge": "平面遮挡与空间层次",
+          "definition": "利用平面图形的遮挡边界、前后覆盖关系确定叠放层次。",
+          "boundary": "区别一般方向定位和立体视图；不把所有视觉识别或推理能力作为本项。",
+          "source_refs": [],
+          "name_status": "本研究命名，非课标逐字标题",
+          "evidence_status": "research_extension_topic_assignment_user_approved",
+          "evidence_note": "用户同意由现有主题承载；依据直接看图审核补充二级内容，未声称该技术深度在本轮课标中逐项列明。"
+        },
+        {
+          "knowledge_id": "GG038",
+          "knowledge": "几何图形的组合规则",
+          "definition": "依据轮廓、内部线段等几何成分的组合、分解或消去关系识别图形构造规律。",
+          "boundary": "必须说明实际几何成分及操作，不能将所有图形智力题或通用逻辑推理都归入。",
+          "source_refs": [],
+          "name_status": "本研究命名，非课标逐字标题",
+          "evidence_status": "research_extension_topic_assignment_user_approved",
+          "evidence_note": "用户同意由现有主题承载；依据直接看图审核补充二级内容，未声称该技术深度在本轮课标中逐项列明。"
+        },
+        {
+          "knowledge_id": "GG039",
+          "knowledge": "曲线连通与纽结链环",
+          "definition": "追踪空间曲线的上下穿越与连续连接，辨认绳圈、纽结和链环的连通分支。",
+          "boundary": "投影交叉不代表曲线相接；本条为拓扑研究扩展，不是普通平面图形或图论顶点度。",
+          "source_refs": [],
+          "name_status": "研究命名，非课标逐字标题",
+          "evidence_status": "research_extension_with_user_approved_four_topic_organization",
+          "evidence_note": "基于既有直接看图审核及用户要求只扩充二级知识点；未核实为所据课标中的明确独立条目，不宣称其全部技术深度由课标规定。"
+        }
+      ]
+    },
+    {
+      "topic_id": "SP",
+      "topic": "统计与概率",
+      "definition": "数据的整理表达、统计分析、计数原理、随机事件与统计推断。本轮另纳入已列明的研究扩展条目，相关内容深度不等于课标已全部规定。",
+      "name_status": "沿用义务教育课标领域名称，在本研究作为topic使用",
+      "knowledge": [
+        {
+          "knowledge_id": "SP001",
+          "knowledge": "数据分类与整理",
+          "definition": "按标准分类，整理频数、频率和数据。",
+          "boundary": "物体仅按形状分类且考图形概念时优先几何。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第一学段（1～2年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                37,
+                38
+              ],
+              "locator_entry": 9
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                38,
+                39
+              ],
+              "locator_entry": 10
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                39,
+                41
+              ],
+              "locator_entry": 11
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                73,
+                75
+              ],
+              "locator_entry": 12
+            }
+          ]
+        },
+        {
+          "knowledge_id": "SP002",
+          "knowledge": "统计表",
+          "definition": "理解统计表、频数表、频率表或列联表的变量、数据和关系。",
+          "boundary": "函数值表标函数；价目表若仅做金额运算，主标数量关系。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                38,
+                39
+              ],
+              "locator_entry": 10
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                39,
+                41
+              ],
+              "locator_entry": 11
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                73,
+                75
+              ],
+              "locator_entry": 12
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "概率与统计",
+              "printed_pages": [
+                30,
+                33
+              ],
+              "locator_entry": 20
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "概率与统计",
+              "printed_pages": [
+                45,
+                49
+              ],
+              "locator_entry": 24
+            }
+          ]
+        },
+        {
+          "knowledge_id": "SP003",
+          "knowledge": "条形统计图",
+          "definition": "读绘条形、复式条形统计图并比较数据。",
+          "boundary": "连续数值分组的直方图与离散条形图区分。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                38,
+                39
+              ],
+              "locator_entry": 10
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                39,
+                41
+              ],
+              "locator_entry": 11
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                73,
+                75
+              ],
+              "locator_entry": 12
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "概率与统计",
+              "printed_pages": [
+                30,
+                33
+              ],
+              "locator_entry": 20
+            }
+          ]
+        },
+        {
+          "knowledge_id": "SP004",
+          "knowledge": "折线统计图",
+          "definition": "读绘时间或序列数据的折线统计图及趋势比较。",
+          "boundary": "变量解析关系与函数性质为核心时用函数标签；不按线条外观判断。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                39,
+                41
+              ],
+              "locator_entry": 11
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                73,
+                75
+              ],
+              "locator_entry": 12
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "概率与统计",
+              "printed_pages": [
+                30,
+                33
+              ],
+              "locator_entry": 20
+            }
+          ]
+        },
+        {
+          "knowledge_id": "SP005",
+          "knowledge": "扇形统计图",
+          "definition": "用扇形统计图表示、读取部分整体比例及比较。",
+          "boundary": "只计算扇形几何量而无统计含义时用面积或角。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                39,
+                41
+              ],
+              "locator_entry": 11
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                73,
+                75
+              ],
+              "locator_entry": 12
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "概率与统计",
+              "printed_pages": [
+                30,
+                33
+              ],
+              "locator_entry": 20
+            }
+          ]
+        },
+        {
+          "knowledge_id": "SP006",
+          "knowledge": "直方图",
+          "definition": "分组数据、频率分布直方图及面积、频率与密度解释。",
+          "boundary": "柱高不一定是频数；区别普通条形图。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                73,
+                75
+              ],
+              "locator_entry": 12
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "概率与统计",
+              "printed_pages": [
+                30,
+                33
+              ],
+              "locator_entry": 20
+            }
+          ]
+        },
+        {
+          "knowledge_id": "SP007",
+          "knowledge": "数据的其他统计表示",
+          "definition": "点图、茎叶图、箱线图等数据分布表示及其统计解释。",
+          "boundary": "这是对课标数据表达内容的研究归并；函数散点拟合可主标相关与回归。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                73,
+                75
+              ],
+              "locator_entry": 12
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "概率与统计",
+              "printed_pages": [
+                30,
+                33
+              ],
+              "locator_entry": 20
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "概率与统计",
+              "printed_pages": [
+                45,
+                49
+              ],
+              "locator_entry": 24
+            }
+          ]
+        },
+        {
+          "knowledge_id": "SP008",
+          "knowledge": "平均数",
+          "definition": "算术平均数、加权平均数及其意义和应用。",
+          "boundary": "中位数众数单列；仅求和不自动标平均数。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                38,
+                39
+              ],
+              "locator_entry": 10
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                39,
+                41
+              ],
+              "locator_entry": 11
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                73,
+                75
+              ],
+              "locator_entry": 12
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "概率与统计",
+              "printed_pages": [
+                30,
+                33
+              ],
+              "locator_entry": 20
+            }
+          ]
+        },
+        {
+          "knowledge_id": "SP009",
+          "knowledge": "中位数与分位数",
+          "definition": "中位数、百分位数、四分位数及在分布中的位置。",
+          "boundary": "四分位距作为离散程度可辅助标离散程度；不与平均数混用。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                73,
+                75
+              ],
+              "locator_entry": 12
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "概率与统计",
+              "printed_pages": [
+                30,
+                33
+              ],
+              "locator_entry": 20
+            }
+          ]
+        },
+        {
+          "knowledge_id": "SP010",
+          "knowledge": "众数",
+          "definition": "众数及其在数据分布中的意义。",
+          "boundary": "最大值或最高频的图形类别需根据是否实际考查众数判断。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                73,
+                75
+              ],
+              "locator_entry": 12
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "概率与统计",
+              "printed_pages": [
+                30,
+                33
+              ],
+              "locator_entry": 20
+            }
+          ]
+        },
+        {
+          "knowledge_id": "SP011",
+          "knowledge": "离散程度",
+          "definition": "极差、方差、标准差及数据波动比较。",
+          "boundary": "数轴上两个点距离不是统计离散程度。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                73,
+                75
+              ],
+              "locator_entry": 12
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "概率与统计",
+              "printed_pages": [
+                30,
+                33
+              ],
+              "locator_entry": 20
+            }
+          ]
+        },
+        {
+          "knowledge_id": "SP012",
+          "knowledge": "抽样与总体估计",
+          "definition": "总体样本、抽样方法及用样本估计总体特征。",
+          "boundary": "抽奖概率与统计抽样的推断任务不同。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                73,
+                75
+              ],
+              "locator_entry": 12
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "概率与统计",
+              "printed_pages": [
+                30,
+                33
+              ],
+              "locator_entry": 20
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/C类",
+              "heading": "社会调查与数据分析",
+              "printed_pages": [
+                65,
+                67
+              ],
+              "locator_entry": 35
+            }
+          ]
+        },
+        {
+          "knowledge_id": "SP013",
+          "knowledge": "随机事件与概率",
+          "definition": "随机现象、样本空间、事件、可能性及简单概率。",
+          "boundary": "条件概率、随机变量等有专门标签时优先具体项。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第三学段（5～6年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                39,
+                41
+              ],
+              "locator_entry": 11
+            },
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                73,
+                75
+              ],
+              "locator_entry": 12
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "概率与统计",
+              "printed_pages": [
+                30,
+                33
+              ],
+              "locator_entry": 20
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "概率与统计",
+              "printed_pages": [
+                45,
+                49
+              ],
+              "locator_entry": 24
+            }
+          ]
+        },
+        {
+          "knowledge_id": "SP014",
+          "knowledge": "频率与概率",
+          "definition": "用试验频率估计概率及理解频率的随机波动。",
+          "boundary": "频数表只读数不必涉及频率与概率关系。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "统计与概率",
+              "printed_pages": [
+                73,
+                75
+              ],
+              "locator_entry": 12
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "概率与统计",
+              "printed_pages": [
+                30,
+                33
+              ],
+              "locator_entry": 20
+            }
+          ]
+        },
+        {
+          "knowledge_id": "SP015",
+          "knowledge": "计数原理与排列组合",
+          "definition": "分类加法、分步乘法原理、排列组合及二项式定理。",
+          "boundary": "简单计数物体用整数与数位；不能把任何图中数点都归排列组合。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "概率与统计",
+              "printed_pages": [
+                45,
+                49
+              ],
+              "locator_entry": 24
+            }
+          ]
+        },
+        {
+          "knowledge_id": "SP016",
+          "knowledge": "条件概率与事件独立性",
+          "definition": "条件概率、独立性和相应事件概率计算。",
+          "boundary": "不能因出现两次试验就默认独立。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "概率与统计",
+              "printed_pages": [
+                30,
+                33
+              ],
+              "locator_entry": 20
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "概率与统计",
+              "printed_pages": [
+                45,
+                49
+              ],
+              "locator_entry": 24
+            }
+          ]
+        },
+        {
+          "knowledge_id": "SP017",
+          "knowledge": "随机变量与分布",
+          "definition": "随机变量、离散分布、期望方差及常见概率分布。",
+          "boundary": "连续正态分布有专门项；更高级联合分布用下列选修项。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "概率与统计",
+              "printed_pages": [
+                45,
+                49
+              ],
+              "locator_entry": 24
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/A类",
+              "heading": "概率与统计",
+              "printed_pages": [
+                54,
+                56
+              ],
+              "locator_entry": 28
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/B类",
+              "heading": "应用统计",
+              "printed_pages": [
+                59,
+                61
+              ],
+              "locator_entry": 31
+            }
+          ]
+        },
+        {
+          "knowledge_id": "SP018",
+          "knowledge": "正态分布",
+          "definition": "正态分布曲线、参数、区间概率及应用。",
+          "boundary": "钟形外观本身不足以确认正态。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "概率与统计",
+              "printed_pages": [
+                45,
+                49
+              ],
+              "locator_entry": 24
+            }
+          ]
+        },
+        {
+          "knowledge_id": "SP019",
+          "knowledge": "相关与回归",
+          "definition": "散点关系、相关系数、一元或二元线性回归与预测解释。",
+          "boundary": "确定函数解析式不自动是统计回归；相关不等于因果。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "概率与统计",
+              "printed_pages": [
+                45,
+                49
+              ],
+              "locator_entry": 24
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/A类",
+              "heading": "概率与统计",
+              "printed_pages": [
+                54,
+                56
+              ],
+              "locator_entry": 28
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/B类",
+              "heading": "应用统计",
+              "printed_pages": [
+                59,
+                61
+              ],
+              "locator_entry": 31
+            }
+          ]
+        },
+        {
+          "knowledge_id": "SP020",
+          "knowledge": "独立性检验",
+          "definition": "用列联表等方法检验分类变量关联。",
+          "boundary": "概率事件独立性计算与统计独立性检验区分。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "概率与统计",
+              "printed_pages": [
+                45,
+                49
+              ],
+              "locator_entry": 24
+            }
+          ]
+        },
+        {
+          "knowledge_id": "SP021",
+          "knowledge": "参数估计与假设检验",
+          "definition": "选修范围内点区间估计、假设、显著性和检验结论。",
+          "boundary": "检验统计量的具体大学理论若超出课标依据需另作扩展审议。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/A类",
+              "heading": "概率与统计",
+              "printed_pages": [
+                54,
+                56
+              ],
+              "locator_entry": 28
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/B类",
+              "heading": "应用统计",
+              "printed_pages": [
+                59,
+                61
+              ],
+              "locator_entry": 31
+            }
+          ]
+        },
+        {
+          "knowledge_id": "SP022",
+          "knowledge": "连续型与二维随机变量",
+          "definition": "选修范围内连续分布、联合分布及相关概率问题。",
+          "boundary": "简单正态区间概率优先正态分布；不自动覆盖完整概率论。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/A类",
+              "heading": "概率与统计",
+              "printed_pages": [
+                54,
+                56
+              ],
+              "locator_entry": 28
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/B类",
+              "heading": "应用统计",
+              "printed_pages": [
+                59,
+                61
+              ],
+              "locator_entry": 31
+            }
+          ]
+        },
+        {
+          "knowledge_id": "SP023",
+          "knowledge": "聚类分析与试验设计",
+          "definition": "选修范围内聚类和正交设计的基本概念与应用。",
+          "boundary": "不能因图片分组就判聚类；不泛化为所有机器学习算法。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/B类",
+              "heading": "应用统计",
+              "printed_pages": [
+                59,
+                61
+              ],
+              "locator_entry": 31
+            }
+          ]
+        },
+        {
+          "knowledge_id": "SP024",
+          "knowledge": "非参数检验与方法选择",
+          "definition": "根据数据与设计条件比较统计检验方法，识别基本非参数检验如Mann-Whitney及其适用前提。",
+          "boundary": "一般参数估计与假设检验仍用SP021；不将图象偏斜单独当作充分的方法选择条件。",
+          "source_refs": [],
+          "name_status": "本研究命名，非课标逐字标题",
+          "evidence_status": "research_extension_topic_assignment_user_approved",
+          "evidence_note": "用户同意由现有主题承载；依据直接看图审核补充二级内容，未声称该技术深度在本轮课标中逐项列明。"
+        }
+      ]
+    },
+    {
+      "topic_id": "AP",
+      "topic": "综合与实践",
+      "definition": "课标生活量与真实问题综合实践；不是不会归类时使用的其他类。本研究按用户确认另纳入跨学科视觉任务，包括单列统计的非数学内容；不是无限制的其他类。",
+      "name_status": "沿用义务教育课标领域名称，在本研究作为topic使用",
+      "knowledge": [
+        {
+          "knowledge_id": "AP001",
+          "knowledge": "人民币",
+          "definition": "人民币单位、币值辨认、换算及支付找零。",
+          "boundary": "一般金额数量关系可辅标数量关系；外币图按实际币值阅读适配并注明研究扩展。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第一学段（1～2年级）",
+              "heading": "综合与实践",
+              "printed_pages": [
+                42,
+                45
+              ],
+              "locator_entry": 13
+            }
+          ]
+        },
+        {
+          "knowledge_id": "AP002",
+          "knowledge": "时、分、秒",
+          "definition": "钟面时刻读取、时间单位换算和经过时间。",
+          "boundary": "钟面角度若实质求角应主标角；函数时间轴不自动属于此项。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第一学段（1～2年级）",
+              "heading": "综合与实践",
+              "printed_pages": [
+                42,
+                45
+              ],
+              "locator_entry": 13
+            }
+          ]
+        },
+        {
+          "knowledge_id": "AP003",
+          "knowledge": "年、月、日",
+          "definition": "日历、日期、年月日关系及日期间隔。",
+          "boundary": "小时分钟计算用时、分、秒。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "综合与实践",
+              "printed_pages": [
+                46,
+                49
+              ],
+              "locator_entry": 14
+            }
+          ]
+        },
+        {
+          "knowledge_id": "AP004",
+          "knowledge": "质量单位",
+          "definition": "克、千克等质量单位、测量比较与换算。",
+          "boundary": "体积长度等用几何主题；密度物理定律不强行归为数学知识。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第二学段（3～4年级）",
+              "heading": "综合与实践",
+              "printed_pages": [
+                46,
+                49
+              ],
+              "locator_entry": 14
+            }
+          ]
+        },
+        {
+          "knowledge_id": "AP005",
+          "knowledge": "数学建模",
+          "definition": "将真实问题转为模型，讨论假设、参数、求解和检验。",
+          "boundary": "只有情境背景或代公式不够；具体方程函数统计优先，确实考建模过程才选本项。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "综合与实践",
+              "printed_pages": [
+                76,
+                79
+              ],
+              "locator_entry": 16
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "必修课程",
+              "heading": "数学建模活动与数学探究活动",
+              "printed_pages": [
+                33,
+                35
+              ],
+              "locator_entry": 21
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选择性必修课程",
+              "heading": "数学建模活动与数学探究活动",
+              "printed_pages": [
+                49,
+                49
+              ],
+              "locator_entry": 25
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/B类",
+              "heading": "模型",
+              "printed_pages": [
+                61,
+                62
+              ],
+              "locator_entry": 32
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/C类",
+              "heading": "数学模型",
+              "printed_pages": [
+                64,
+                65
+              ],
+              "locator_entry": 34
+            }
+          ]
+        },
+        {
+          "knowledge_id": "AP006",
+          "knowledge": "调查方案与数据报告",
+          "definition": "调查方案、抽样设计、数据报告的组织与评价。",
+          "boundary": "仅计算样本平均数用统计知识；完整方案过程才用本项。",
+          "name_status": "研究规范化名称；不保证逐字等同课标标题",
+          "evidence_status": "curriculum_content_based_research_grouping",
+          "evidence_note": "下列页码定位相关内容；不保证定义中每个细节均为课标原句，具体要求须结合正文。",
+          "source_refs": [
+            {
+              "document_key": "compulsory_2025",
+              "context": "第四学段（7～9年级）",
+              "heading": "综合与实践",
+              "printed_pages": [
+                76,
+                79
+              ],
+              "locator_entry": 16
+            },
+            {
+              "document_key": "high_school_2025",
+              "context": "选修课程/C类",
+              "heading": "社会调查与数据分析",
+              "printed_pages": [
+                65,
+                67
+              ],
+              "locator_entry": 35
+            }
+          ]
+        },
+        {
+          "knowledge_id": "AP007",
+          "knowledge": "测量与刻度读数",
+          "definition": "理解测量工具的数字刻度、分度值与示值，读取和比较量值；包括摄氏或华氏温度计的基本读数。",
+          "boundary": "不要求热学规律；温标单位是情境信息。长度、时间、质量已有专门条目时优先相应条目；不把只读刻度一律当有理数。",
+          "source_refs": [],
+          "name_status": "用户确认的研究命名，不是课标逐字标题",
+          "evidence_status": "research_extension_user_approved",
+          "evidence_note": "用户确认的研究补充。课标有测量与生活量内容背景，但本轮未核实“测量与刻度读数”是原文独立知识条目。"
+        },
+        {
+          "knowledge_id": "AP008",
+          "knowledge": "跨学科应用",
+          "definition": "本研究保留的跨学科视觉任务，包括科学规律、工艺流程、语言符号等与图示信息的联合应用。",
+          "boundary": "是用户确定的数据集组织标签，不证明每题包含数学推理。保留实际学科与任务性质，避免把非数学任务报告为数学知识增益。一般数学图表题不能仅因专业背景自动归入此项。",
+          "source_refs": [],
+          "name_status": "用户确认的研究命名，不是课标逐字标题",
+          "evidence_status": "research_extension_user_approved",
+          "evidence_note": "用户确认的研究组织扩展；并非官方课标明确收录生物题、色彩题或英语字谜的证明。"
+        }
+      ],
+      "previous_topic_definition": "课标生活量与真实问题综合实践；不是不会归类时使用的其他类。",
+      "scope_extension_status": "user_approved_research_extension_not_official_domain_definition"
+    }
+  ],
+  "previous_version": "curriculum_topic_knowledge_20261203_merged6"
+}

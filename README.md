@@ -1,0 +1,9 @@
+# 数学反事实研究数据集
+
+本版基于当前修正后的数据和最新知识点、图片类型、图文关系覆盖表；原题与候选按sample_id关联。
+train、valid、test下分别是originals.parquet和candidates.parquet；图片存储在images/，路径相对于本目录。
+原题和候选分别满足8:1:1最大余数整数目标。防泄漏隔离组保持完整；四大主题、主知识点和原图类型高优先级软平衡，来源次之，难度不参与。
+候选知识点和图文关系按既定策略共用原题标签；图像类型保留已有标注及其状态，历史单一类型并非都重新审核。
+MathVista_672的两条候选按用户明确要求纳入；点覆盖风险保存在quality_flags和restored_candidate_risks.json。
+仅排除已知跨组共享像素及历史匹配约束，不能证明没有所有语义重复。重划分后评测不能使用旧划分训练过的模型。
+distributions.json记录各集合实际类别分布；topic_knowledge.json为词表；verification.json为导出核验。

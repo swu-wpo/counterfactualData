@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "originals": 8498,
+  "candidates": 16017,
+  "images_sha256_checked": true,
+  "shared_pixels_cross_split": 0,
+  "group_constraints_cross_split": 0,
+  "parent_candidate_split_mismatch": 0,
+  "source_artifacts_unchanged": true,
+  "both_811_integer_targets_met": true,
+  "risk_flags_preserved": true,
+  "in_memory_parquet_exact_roundtrip": true,
+  "parquet_schemas_identical_across_splits": true,
+  "schema_normalization_preserved_all_record_values": true
+}

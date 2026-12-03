@@ -1,0 +1,72 @@
+{
+  "created_at": "2026-12-03T15:08:02+08:00",
+  "source_release": "D:\\python_workspace\\counterfactDataset\\counter\\datasets\\single_choice_dedup_mathvista_restored_20261203",
+  "requested_ratios": {
+    "train": 0.8,
+    "valid": 0.1,
+    "test": 0.1
+  },
+  "original_count": 8498,
+  "candidate_count": 16017,
+  "split_counts": {
+    "train": {
+      "originals": 6798,
+      "candidates": 12813
+    },
+    "valid": {
+      "originals": 850,
+      "candidates": 1602
+    },
+    "test": {
+      "originals": 850,
+      "candidates": 1602
+    }
+  },
+  "original_targets": {
+    "train": 6798,
+    "valid": 850,
+    "test": 850
+  },
+  "candidate_targets": {
+    "train": 12813,
+    "valid": 1602,
+    "test": 1602
+  },
+  "grouping": "prior isolation components plus retained constraints; no cross-split original or candidate",
+  "balance_weights": {
+    "topic": 8,
+    "knowledge": 8,
+    "image_type": 8,
+    "source": 2
+  },
+  "balance_basis": "original primary topic, primary knowledge, original image type and source; candidate counts exact",
+  "difficulty_used": false,
+  "relation_used_for_optimization": false,
+  "seed": 20261127,
+  "image_storage": "dataset-relative copied PNG; byte hash verified",
+  "source_fingerprints": {
+    "D:\\python_workspace\\counterfactDataset\\counter\\datasets\\single_choice_dedup_mathvista_restored_20261203\\summary.json": "b0c6390773a158bec4e89d45f2e5fb3ee20f4454369c99642e108bc1600a0ca6",
+    "D:\\python_workspace\\counterfactDataset\\counter\\datasets\\single_choice_dedup_mathvista_restored_20261203\\groups.json": "1367b7e27b10fad089c726c1c450773e87e983bbed1c940869d11488b8bf239b",
+    "D:\\python_workspace\\counterfactDataset\\counter\\datasets\\single_choice_dedup_mathvista_restored_20261203\\group_constraints.json": "362cf2d5c9c7aed369efad4390f72fbcbc7392959b73538c0c26d81e80f93bb4",
+    "D:\\python_workspace\\counterfactDataset\\counter\\datasets\\single_choice_dedup_mathvista_restored_20261203\\restored_candidates.json": "ca8a6309b19bc14267a7ae59c2686f9121ed529329002e9bce690b8328b50bea",
+    "D:\\python_workspace\\counterfactDataset\\counter\\datasets\\single_choice_dedup_mathvista_restored_20261203\\metadata\\topic_knowledge\\annotations.resolved.json": "ff7ebae8cd702e75f103120489413d0941ebc7151146591559f02933311970fc",
+    "D:\\python_workspace\\counterfactDataset\\counter\\datasets\\single_choice_dedup_mathvista_restored_20261203\\metadata\\topic_knowledge\\topic_knowledge.json": "9cf629382543a468cde9e4d3ee9103bbedb8c87f1893ea08529e668e1c6bf5c6",
+    "D:\\python_workspace\\counterfactDataset\\counter\\datasets\\single_choice_dedup_mathvista_restored_20261203\\metadata\\image_types\\summary.json": "c46915386a99959372cba01e5110aa0ae5ac7b297aac3b764c8eacdf69bca79d",
+    "D:\\python_workspace\\counterfactDataset\\counter\\datasets\\single_choice_dedup_mathvista_restored_20261203\\metadata\\image_types\\image_type_annotations.json": "ac114af38b0472f0be404e99d044d67fdd2ace24235810b22a5b551f189bbb5a",
+    "D:\\python_workspace\\counterfactDataset\\counter\\analysis\\geoqa_relation_mapping_20261203\\original_relations.json": "34be9d5db879aab336f5e4c66ded42284fb2995bb6a935d733b01b7c71e92a42",
+    "D:\\python_workspace\\counterfactDataset\\counter\\analysis\\geoqa_relation_mapping_20261203\\candidate_relations.json": "c76ee2ecb139e583f606d1a8685e3d6a39b58a8f7108c2606877536b8caf9298",
+    "D:\\python_workspace\\counterfactDataset\\counter\\datasets\\single_choice_dedup_mathvista_restored_20261203\\train\\originals.json": "a67fe7d2847f4bc2e7b033838d18edcbd059cf5ab2a3f573b402b7dbe19a53d0",
+    "D:\\python_workspace\\counterfactDataset\\counter\\datasets\\single_choice_dedup_mathvista_restored_20261203\\train\\candidates.json": "147e18d3cdfba29d20a3ca3f41e2b9c508ee4632f5f81451e994e3e9b9c4fdc5",
+    "D:\\python_workspace\\counterfactDataset\\counter\\datasets\\single_choice_dedup_mathvista_restored_20261203\\valid\\originals.json": "fccf5b665e618da4d10c191660c9bb2beb72d7a3a658d68ac7491ffa2ff72555",
+    "D:\\python_workspace\\counterfactDataset\\counter\\datasets\\single_choice_dedup_mathvista_restored_20261203\\valid\\candidates.json": "46b8c1177a5cfc81fe6c0b1811fe0b57667eae8b7cd747df1b23fbc74735422e",
+    "D:\\python_workspace\\counterfactDataset\\counter\\datasets\\single_choice_dedup_mathvista_restored_20261203\\test\\originals.json": "5fd9e5db5544cd09e8ec130496dc64c3e4dfb9f9ae02a17882aa0e9689a162e7",
+    "D:\\python_workspace\\counterfactDataset\\counter\\datasets\\single_choice_dedup_mathvista_restored_20261203\\test\\candidates.json": "d45de6d61b755ab60988856a80174620f2e5002366ca5968dae4feef61d56bcd"
+  },
+  "known_risk_candidates": [
+    "MathVista_672_F2_pycf1",
+    "MathVista_672_F3_pycf1"
+  ],
+  "distribution_file": "distributions.json",
+  "full_semantic_dedup_not_guaranteed": true,
+  "original_checkpoint_leakage_warning": true
+}
